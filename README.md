@@ -223,7 +223,7 @@ sudo systemctl restart chessboard
 
 - **Pas de structure mécanique :** les mouvements ont été testés moteurs à vide.
 - **Pas de détection des pièces :** le plateau suppose que tout est en position de départ et rejoue toujours la partie depuis le premier coup.
-- **Les coups se jouent sur le site ou l'appli Lichess**, pas encore depuis l'interface.
+- **Les coups se jouent sur le site ou l'appli Lichess**
 - **Promotion :** le pion n'est pas remplacé, il faut le changer à la main.
 - **Coup annulé sur Lichess :** non géré, le plateau s'arrête avec une erreur.
 - L'interface a besoin d'internet, même pour les démos (polices et Tailwind chargés en ligne).
