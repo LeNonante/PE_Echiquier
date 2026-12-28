@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 680" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1060" height="680" fill="#fff"/>
+<path d="M100 80V145H900" fill="none" stroke="#222" stroke-width="3" />
+<path d="M260 50H320" fill="none" stroke="#d62828" stroke-width="3" />
+<path d="M450 50H520V120" fill="none" stroke="#d62828" stroke-width="3" />
+<path d="M170 120H840" fill="none" stroke="#d62828" stroke-width="3" />
+<path d="M170 120V200" fill="none" stroke="#d62828" stroke-width="3" />
+<path d="M500 120V200" fill="none" stroke="#d62828" stroke-width="3" />
+<path d="M840 120V200" fill="none" stroke="#d62828" stroke-width="3" />
+<path d="M210 145V200" fill="none" stroke="#222" stroke-width="3" />
+<path d="M560 145V200" fill="none" stroke="#222" stroke-width="3" />
+<path d="M900 145V200" fill="none" stroke="#222" stroke-width="3" />
+<circle cx="500" cy="120" r="5" fill="#d62828"/>
+<circle cx="520" cy="120" r="5" fill="#d62828"/>
+<circle cx="210" cy="145" r="5" fill="#222"/>
+<circle cx="560" cy="145" r="5" fill="#222"/>
+<text x="272" y="42" font-size="16" text-anchor="middle" fill="#d62828" font-weight="bold">+</text>
+<text x="86" y="98" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">−</text>
+<text x="660" y="112" font-size="13" text-anchor="middle" fill="#d62828" font-weight="normal">24 V (+)</text>
+<text x="715" y="164" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">Masse (−), commune à tout le montage</text>
+<rect x="60" y="20" width="200" height="60" rx="6" fill="#fde8e8" stroke="#555" stroke-width="1.5" />
+<text x="160.0" y="46.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Alimentation 24 V</text>
+<text x="160.0" y="64.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">100 W</text>
+<rect x="320" y="28" width="130" height="44" rx="6" fill="#fff3d6" stroke="#555" stroke-width="1.5" />
+<text x="385.0" y="55.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Fusible 3 A</text>
+<path d="M190 260V340" fill="none" stroke="#e07a00" stroke-width="3" />
+<text x="200" y="305" font-size="13" text-anchor="start" fill="#e07a00" font-weight="normal">5 V, prise micro-USB</text>
+<rect x="80" y="200" width="220" height="60" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.5" />
+<text x="190.0" y="226.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Convertisseur 24 → 5 V</text>
+<text x="190.0" y="244.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">à régler à 5,1 V avant usage</text>
+<rect x="80" y="340" width="220" height="80" rx="6" fill="#e6f4ea" stroke="#555" stroke-width="1.5" />
+<text x="190.0" y="376.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Raspberry Pi 3B</text>
+<text x="190.0" y="394.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">Flask, Lichess, trajets</text>
+<path d="M300 380H400" fill="none" stroke="#1d6fd1" stroke-width="3" />
+<text x="350" y="370" font-size="13" text-anchor="middle" fill="#1d6fd1" font-weight="normal">USB</text>
+<path d="M460 420V520" fill="none" stroke="#7b3fb5" stroke-width="3" />
+<path d="M600 420V520" fill="none" stroke="#7b3fb5" stroke-width="3" />
+<rect x="400" y="200" width="260" height="220" rx="6" fill="#e3eefb" stroke="#555" stroke-width="1.5" />
+<text x="530.0" y="315.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold"></text>
+<text x="500" y="218" font-size="14" text-anchor="middle" fill="#d62828" font-weight="bold">+</text>
+<text x="560" y="218" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">−</text>
+<text x="530" y="262" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">CNC Shield V3</text>
+<text x="530" y="282" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">enfiché sur l’Arduino Uno (GRBL)</text>
+<rect x="412" y="310" width="96" height="44" rx="4" fill="#fff" stroke="#555"/>
+<text x="460" y="329" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">A4988 (X)</text>
+<text x="460" y="346" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">3 cavaliers</text>
+<rect x="552" y="310" width="96" height="44" rx="4" fill="#fff" stroke="#555"/>
+<text x="600" y="329" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">A4988 (Y)</text>
+<text x="600" y="346" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">3 cavaliers</text>
+<text x="650" y="385" font-size="12" text-anchor="end" fill="#2a9134" font-weight="normal">CoolEn (A3)</text>
+<text x="410" y="385" font-size="12" text-anchor="start" fill="#1d6fd1" font-weight="normal">USB</text>
+<text x="410" y="410" font-size="12" text-anchor="start" fill="#777" font-weight="normal">D9 / D10</text>
+<rect x="400" y="520" width="120" height="70" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.5" />
+<text x="460.0" y="551.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Moteur X</text>
+<text x="460.0" y="569.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">NEMA 17</text>
+<rect x="540" y="520" width="120" height="70" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.5" />
+<text x="600.0" y="551.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Moteur Y</text>
+<text x="600.0" y="569.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">NEMA 17</text>
+<text x="530" y="475" font-size="13" text-anchor="middle" fill="#7b3fb5" font-weight="normal">4 fils chacun</text>
+<path d="M840 260V340" fill="none" stroke="#e07a00" stroke-width="3" />
+<path d="M900 260V340" fill="none" stroke="#222" stroke-width="3" />
+<text x="830" y="305" font-size="13" text-anchor="end" fill="#e07a00" font-weight="normal">12 V</text>
+<text x="910" y="305" font-size="13" text-anchor="start" fill="#222" font-weight="normal">masse</text>
+<path d="M660 380H760" fill="none" stroke="#2a9134" stroke-width="3" />
+<text x="710" y="370" font-size="13" text-anchor="middle" fill="#2a9134" font-weight="normal">commande</text>
+<path d="M840 420V520" fill="none" stroke="#e07a00" stroke-width="3" />
+<path d="M900 420V520" fill="none" stroke="#222" stroke-width="3" />
+<text x="830" y="440" font-size="13" text-anchor="end" fill="#e07a00" font-weight="normal">V+</text>
+<text x="910" y="440" font-size="13" text-anchor="start" fill="#222" font-weight="normal">V−</text>
+<path d="M840 475H900" fill="none" stroke="#222" stroke-width="3" />
+<circle cx="840" cy="475" r="5" fill="#e07a00"/>
+<circle cx="900" cy="475" r="5" fill="#222"/>
+<path d="M882 464V486L862 475Z" fill="#222"/><path d="M860 463V487" stroke="#222" stroke-width="4"/>
+<text x="912" y="472" font-size="13" text-anchor="start" fill="#222" font-weight="normal">Diode 1N4007</text>
+<text x="912" y="488" font-size="12" text-anchor="start" fill="#222" font-weight="normal">bague côté V+</text>
+<rect x="760" y="200" width="220" height="60" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.5" />
+<text x="870.0" y="226.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Convertisseur 24 → 12 V</text>
+<text x="870.0" y="244.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">tension fixe</text>
+<rect x="760" y="340" width="220" height="80" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.5" />
+<text x="870.0" y="367.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Module MOSFET</text>
+<text x="870.0" y="385.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">entrée SIG, VIN et GND</text>
+<text x="870.0" y="403.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">sortie V+ et V−</text>
+<rect x="760" y="520" width="220" height="70" rx="6" fill="#fde8e8" stroke="#555" stroke-width="1.5" />
+<text x="870.0" y="551.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Électroaimant 12 V</text>
+<text x="870.0" y="569.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">M8 : allumé, M9 : éteint</text>
+<path d="M300 555H350V405H400" fill="none" stroke="#888" stroke-width="3" stroke-dasharray="7 5"/>
+<rect x="80" y="520" width="220" height="70" rx="6" fill="#fafafa" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="190.0" y="551.0" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">2 fins de course</text>
+<text x="190.0" y="569.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">prévues, pas encore posées</text>
+<path d="M80 640H108" fill="none" stroke="#d62828" stroke-width="3" />
+<text x="115" y="645" font-size="13" text-anchor="start" fill="#222" font-weight="normal">24 V</text>
+<path d="M175 640H203" fill="none" stroke="#e07a00" stroke-width="3" />
+<text x="210" y="645" font-size="13" text-anchor="start" fill="#222" font-weight="normal">5 V ou 12 V</text>
+<path d="M315 640H343" fill="none" stroke="#222" stroke-width="3" />
+<text x="350" y="645" font-size="13" text-anchor="start" fill="#222" font-weight="normal">masse</text>
+<path d="M420 640H448" fill="none" stroke="#1d6fd1" stroke-width="3" />
+<text x="455" y="645" font-size="13" text-anchor="start" fill="#222" font-weight="normal">données</text>
+<path d="M535 640H563" fill="none" stroke="#2a9134" stroke-width="3" />
+<text x="570" y="645" font-size="13" text-anchor="start" fill="#222" font-weight="normal">commande aimant</text>
+<path d="M705 640H733" fill="none" stroke="#7b3fb5" stroke-width="3" />
+<text x="740" y="645" font-size="13" text-anchor="start" fill="#222" font-weight="normal">bobines moteur</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3ODEzMzIyMS1mN2Q4LTQ2OGQtOWFkNC1iOGRlNGI0ZDk0YWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOI7U31SwlHe/Hqax1KsngMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2OTJlNzE3MC04NzI3LTQ2NzUtOGJjMS0wYmQ0MTU1ZmI2MjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoL5fZIyU8FX+QZf/Q11q6CAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgglXWII3ZG2L8idBbuf4YIIZLtbTVTiqZTFeGei3YBP7OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGHLn8yUycqu1KwI96EFDjMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICd2vtvBZQFH2lzWOhT79sgyMz5FShkuAGF7/up8Kq1XZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSX6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjc4MTMzMjIxLWY3ZDgtNDY4ZC05YWQ0LWI4ZGU0YjRkOTRhYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRlZGY2YmE3LTUxNDEtNDE4ZS1iNGE3LWZjM2I3Y2M4Zjk3ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCVdYgjdkbYvyJ0Fu5/hgghku1tNVOKplMV4Z6LdgE/s6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggs4V/7oxacwvFSCaCceRO4++c0pHQHBWzsyYxgPYQR52iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggP4yP4avjyyMKj1B1fo1b+sTf9n88SmRwgC2K1XJ+z/d0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGBmMruvXDZiEW5t46H34iH4puScBxqIW1PAvGixAdXgaMsHoyTXhlVYhvgft/zu7O/aLL43GTD+is4ARSSdSHg=</c2pa:manifest></metadata></svg>
