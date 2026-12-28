@@ -110,6 +110,20 @@
                 color: #e5e2e1;
             }
 
+            .plateau-btn {
+                font-family: 'Manrope', sans-serif;
+                font-size: 13px;
+                font-weight: 600;
+                color: #412d00;
+                background-color: #e9c176;
+                border: none;
+                border-radius: 0.25rem;
+                padding: 10px 22px;
+                cursor: pointer;
+            }
+
+            .plateau-btn:hover { background-color: #f0cc87; }
+
             /* ---------- Player cards ---------- */
             .players-grid {
                 display: grid;
@@ -240,6 +254,23 @@
                         <div class="info-bar">
                             <span class="info-bar-id">ID de partie&nbsp;: #{{ game_id }}</span>
                             <span class="info-bar-mode" id="mode-label">Connexion au flux Lichess…</span>
+                        </div>
+
+                        <!-- Plateau physique -->
+                        <div class="info-bar">
+                            {% if etat.en_cours %}
+                            <span class="info-bar-mode">Sur le plateau : {{ etat.titre }}</span>
+                            <form method="post" action="{{ url_for('arreter_demonstration') }}">
+                                <button type="submit" class="plateau-btn">Arrêter</button>
+                            </form>
+                            {% else %}
+                            <span class="info-bar-mode">
+                                {% if etat.erreur %}Erreur : {{ etat.erreur }}{% else %}Pièces en position de départ ?{% endif %}
+                            </span>
+                            <form method="post" action="{{ url_for('lancer_partie_plateau', game_id=game_id) }}">
+                                <button type="submit" class="plateau-btn">Jouer sur le plateau</button>
+                            </form>
+                            {% endif %}
                         </div>
 
                         <!-- Player cards -->

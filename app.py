@@ -2,11 +2,14 @@ from flask import Flask, render_template, request, redirect, url_for, Response, 
 from assets.lichess_api_functions import *
 from assets.gestion_env import *
 from assets.gestion_client import *
+from assets import lecteur
+from assets.flux_lichess import s_abonner, se_desabonner
 from datetime import datetime
 import json
 import os
 import io
 import markdown
+import queue
 
 app = Flask(__name__)
 
@@ -120,7 +123,21 @@ def rejoindre():
 def demonstrations():
     with open("assets/fichiers_pgn/infos.json", "r", encoding="utf-8") as f:
         demos = json.load(f)
-    return render_template('demonstrations.html', demos=demos)
+    return render_template('demonstrations.html', demos=demos, etat=lecteur.etat)
+
+@app.route('/demonstrations/<int:demo_id>/lancer', methods=['POST'])
+def lancer_demonstration(demo_id):
+    with open("assets/fichiers_pgn/infos.json", "r", encoding="utf-8") as f:
+        demos = json.load(f)
+    for demo in demos:
+        if demo["id"] == demo_id:
+            lecteur.lancer(demo["nom"], lecteur.coups_pgn("assets/fichiers_pgn/" + demo["fichier_pgn"]))
+    return redirect(url_for('demonstrations'))
+
+@app.route('/demonstrations/arreter', methods=['POST'])
+def arreter_demonstration():
+    lecteur.arreter()
+    return redirect(request.referrer or url_for('demonstrations'))
 
 DOC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "documentation")
 
@@ -157,7 +174,14 @@ def documentation_pdf():
 def suivi_partie(game_id):
     if get_client() is None:
         return redirect(url_for('settings'))
-    return render_template('game_live.html', game_id=game_id)
+    return render_template('game_live.html', game_id=game_id, etat=lecteur.etat)
+
+@app.route('/partie/<game_id>/plateau', methods=['POST'])
+def lancer_partie_plateau(game_id):
+    if get_client() is None:
+        return redirect(url_for('settings'))
+    lecteur.lancer(f"Partie Lichess {game_id}", lecteur.coups_lichess(get_client(), game_id))
+    return redirect(url_for('suivi_partie', game_id=game_id))
 
 @app.route('/partie/<game_id>/stream')
 def suivi_partie_stream(game_id):
@@ -166,12 +190,22 @@ def suivi_partie_stream(game_id):
         return redirect(url_for('settings'))
 
     def event_stream():
+        file = s_abonner(client, game_id)
         try:
-            for event in stream_partie_events(client, game_id):
+            while True:
+                try:
+                    event = file.get(timeout=15)
+                except queue.Empty:
+                    yield ": ping\n\n"  # garde la connexion ouverte et détecte une page fermée
+                    continue
+                if event is None:
+                    return
+                if isinstance(event, Exception):
+                    print(f"[suivi_partie] flux interrompu pour la partie {game_id} : {event}")
+                    return
                 yield f"data: {json.dumps(event)}\n\n"
-            return
-        except Exception as e:
-            print(f"[suivi_partie] flux temps réel interrompu pour la partie {game_id} : {e}")
+        finally:
+            se_desabonner(game_id, file)
 
     return Response(
         event_stream(),
@@ -184,4 +218,4 @@ init_client_from_env()  # connexion au lancement si un token est déjà enregist
 if __name__ == '__main__':
     # threaded=True : indispensable pour que le flux SSE de suivi de partie (connexion
     # longue durée) ne bloque pas les autres requêtes sur le serveur de développement.
-    app.run(host='0.0.0.0', port=80, debug=True, threaded=True)
+    app.run(host='0.0.0.0', port=80, debug=False, use_reloader=False, threaded=True)

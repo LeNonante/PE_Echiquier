@@ -253,6 +253,17 @@
                         <!-- Card -->
                         <div style="background-color:#1c1b1b;border:1px solid rgba(245,242,237,0.08);border-radius:0.5rem;padding:2rem;box-shadow:0 4px 16px rgba(0,0,0,0.45),0 1px 4px rgba(0,0,0,0.3);">
 
+                            {% if etat.en_cours %}
+                            <div class="demo-row">
+                                <p class="demo-players">En cours sur le plateau : {{ etat.titre }}</p>
+                                <form method="post" action="{{ url_for('arreter_demonstration') }}">
+                                    <button type="submit" class="demo-btn">Arrêter</button>
+                                </form>
+                            </div>
+                            {% elif etat.erreur %}
+                            <p class="demo-players">Erreur : {{ etat.erreur }}</p>
+                            {% endif %}
+
                             <span class="section-label">Parties disponibles</span>
 
                             <div class="demo-list">
@@ -266,10 +277,12 @@
                                         <p class="demo-players">{{ demo.joueur1 }} — {{ demo.joueur2 }}</p>
                                         <p class="demo-desc">{{ demo.description }}</p>
                                     </div>
-                                    <a href="#" class="demo-btn" data-demo-id="{{ demo.id }}">
-                                        <span class="material-symbols-outlined">play_arrow</span>
-                                        Lancer
-                                    </a>
+                                    <form method="post" action="{{ url_for('lancer_demonstration', demo_id=demo.id) }}">
+                                        <button type="submit" class="demo-btn">
+                                            <span class="material-symbols-outlined">play_arrow</span>
+                                            Lancer
+                                        </button>
+                                    </form>
                                 </div>
                                 {% endfor %}
                             </div>

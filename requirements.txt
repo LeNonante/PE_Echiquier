@@ -3,3 +3,5 @@ flask
 python-dotenv
 markdown
 xhtml2pdf
+chess
+pyserial
